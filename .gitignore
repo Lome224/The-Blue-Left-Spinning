@@ -5,3 +5,16 @@
 .vscode/ipch
 
 .DS_Store
+
+# Audio archive prepared separately for Drive.
+/recordings/
+
+__pycache__/
+*.pyc
+
+# Audio recordings (shared via Drive, not git)
+/final recordings/
+*.aif
+*.wav
+*.flac
+_to_delete/

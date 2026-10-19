@@ -1,0 +1,92 @@
+{
+  "review_date": "2026-09-08",
+  "v2_rows_supplied": 9989,
+  "v2_rows_original_author_report": 10000,
+  "v2_observed_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "files_sha256": {
+    "sample-console-log.txt": "9b6091e7c20bfa88c6f695ef20cfc29628c99d994eba7361b91113a58396773a",
+    "repository-snapshot-02e6ee5/README.md": "d13fd30606cafc207155cffd62dd8e17b8c846da659a7dec21c13338ea1073c6",
+    "repository-snapshot-02e6ee5/src/Master.py": "88a4b10647331e31f67f89883bde581b8ab688e14c6185ef636ffd59f600878f",
+    "repository-snapshot-02e6ee5/src/SynthOG.maxpat": "f34f8c48d6d586f5c1eaced0b9e2bde15e4bfb3754690b76d33f1f4c3078d539",
+    "repository-snapshot-02e6ee5/src/chart.py": "1a2fa8841fed6f7b44f385c6871eaf20896c02e1664c0d2cdfac0b91b6890909",
+    "repository-snapshot-02e6ee5/src/modbus.py": "784d6a58c9745dcdfa41a063f0591e4da3b8d91039afe556db6c9f2b2a1fbc01",
+    "repository-snapshot-02e6ee5/src/osc.py": "07fb6af4fa14524da0915d487ed9ced1f4475cf5f006e09c0f4fa0367e3da0ff",
+    "repository-snapshot-02e6ee5/src/osc_server.py": "8d30b5f648de6fe4b6d0ae73bb54c068108df72ea3e5d00c5e940816c491355b",
+    "repository-snapshot-02e6ee5/src/test_main.py": "2e6c76455bf44949cc07196b489515ce3d64747005d93f1c5d23842a0d22797d",
+    "repository-snapshot-02e6ee5/src/test_osc.py": "18bea1142032c7c9f641a8580ad0ba3e9d0f6ab781fa656835674090f75ad447",
+    "repository-snapshot-02e6ee5/src/test_osc_detailed.py": "8a70159fdc27a2ffad953c706cbd5419c81c32c01931e272fbca8a459ff43282",
+    "repository-snapshot-02e6ee5/src/test_osc_max.py": "02d3d140547c5dd50af72703507a1d0f30600de707a26fc54b6d0f94f5608138",
+    "repository-snapshot-02e6ee5/src/utils.py": "3427004d47f6dbedcfd0e5ae878d29da1a041637353d0104969ed91ca8cef75a",
+    "v2-coll-excerpt-rows-1-88.txt": "dd2a01d264f42aa7bb3d8c9bbc779afa3df58c759af7c6e5d945d3b635a66c09"
+  },
+  "associated_repository": "https://github.com/Lome224/Lorem-Ipsum",
+  "retrieved_snapshot_commit": "02e6ee562b621085ae0b7d09b36a19a848083371",
+  "historical_v1_gating_author_report": "No gates at all",
+  "retrieved_snapshot_verified_as_historical_v1": false,
+  "snapshot_identity_note": "The author reports that the repository may have been updated after V1. Gates in this snapshot must not be attributed to historical V1.",
+  "v2_supplied_index_ranges": [
+    [
+      1,
+      88
+    ],
+    [
+      100,
+      10000
+    ]
+  ],
+  "v2_missing_indices_from_supplied_ranges": [
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "v2_locally_archived_index_ranges": [
+    [
+      1,
+      88
+    ]
+  ],
+  "v2_later_rows_storage": "Conversation reply only; not assembled into a local coll file",
+  "v2_architecture_author_report": "Only coll contents differed from exhibited version; gating and cycle-clock chain retained",
+  "v2_observed_values_scope": "Locally archived rows 1\u201388",
+  "correction_date": "2026-09-09"
+}

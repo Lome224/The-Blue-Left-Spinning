@@ -5,6 +5,10 @@ Python / Max MSP tooling on the host.
 
 ## Repo layout
 
+The two studies (table and gate ablation, pause variants) are in
+[experiments/](experiments/README.md): variant patches, synthetic session CSVs, replay and
+analysis scripts, and results. Audio recordings are kept outside git (`recordings/`, Drive).
+
 ```text
 .
 ├── firmware/
@@ -20,7 +24,9 @@ Python / Max MSP tooling on the host.
 │       ├── check_sensor.py
 │       └── check_osc.py
 ├── max/
-│   └── SynthOG.maxpat         Max MSP patch
+│   ├── SynthOG.maxpat         Max MSP patch (exhibited)
+│   └── tables/moreObvious.txt Final two-band coll table
+├── experiments/               Ablation and pause-variant studies
 ├── scripts/                   Helper scripts
 ├── docs/
 │   └── HARDWARE.md            Pinout, wiring, and control-flow diagrams
