@@ -1,4 +1,4 @@
-# Lorem Ipsum
+# The Blue Left Spinning
 
 Single-board motor controller running on an Arduino Nano plus supporting
 Python / Max MSP tooling on the host.
